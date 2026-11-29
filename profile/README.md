@@ -1,66 +1,74 @@
-# CDLI.ai
+# CDLI
 
 <p>
   <a href="#english">English</a> ·
   <a href="#turkce">Türkçe</a> ·
-  <a href="https://cdli.ai">Website</a> ·
-  <a href="https://github.com/cdliai">GitHub</a> ·
-  <a href="mailto:info@cdli.ai">Contact</a>
+  <a href="https://cdli.ai">cdli.ai</a> ·
+  <a href="https://huggingface.co/CDLIai">Hugging Face</a> ·
+  <a href="https://x.com/cdli_ai">X</a> ·
+  <a href="https://www.linkedin.com/company/cdli-ai/">LinkedIn</a> ·
+  <a href="mailto:info@cdli.ai">info@cdli.ai</a>
 </p>
 
 <details id="english" open>
 <summary><strong>English</strong></summary>
 
-## Product and systems lab for agentic software, decision intelligence, and applied AI infrastructure.
+## AI research and technology company in Istanbul, Türkiye.
 
-CDLI builds production systems where language models, retrieval, automation, and human review work together. Our public work is a window into the research, tools, and engineering practices behind private product systems.
+CDLI is an artificial intelligence research and technology company based in Istanbul, Türkiye. It conducts research on Turkish language models and forecasting systems, develops its own products, and builds AI systems, automation and enterprise software for organizations.
+
+CDLI is the number 451 written in Roman numerals. Registered name: CDLI Yapay Zeka Teknolojileri Limited Şirketi.
 
 </details>
 
 <details id="turkce">
 <summary><strong>Türkçe</strong></summary>
 
-## Ajan tabanlı yazılım, karar zekası ve uygulamalı AI altyapısı için ürün ve sistem laboratuvarı.
+## İstanbul'da kurulmuş yapay zeka araştırma ve teknoloji şirketi.
 
-CDLI; dil modelleri, geri getirim, otomasyon ve insan denetiminin birlikte çalıştığı üretim sistemleri geliştirir. Açık çalışmalarımız, özel ürün sistemlerinin arkasındaki araştırma, araçlar ve mühendislik pratiklerine açılan bir penceredir.
+CDLI, İstanbul'da kurulmuş bir yapay zeka araştırma ve teknoloji şirketidir. Türkçe dil modelleri ve tahmin sistemleri üzerine araştırma yürütür, kendi ürünlerini geliştirir ve kurumlar için yapay zeka sistemleri, otomasyon ve kurumsal yazılım kurar.
+
+Tescilli unvan: CDLI Yapay Zeka Teknolojileri Limited Şirketi.
 
 </details>
 
 ---
 
-## Systems
+## Research
 
-| Area | Repositories | Status |
+| Work | What it is | Links |
 | --- | --- | --- |
-| Product platforms | [ULAK backend](https://github.com/cdliai/ulak-backend), [ULAK Apple app](https://github.com/cdliai/ulak-apple-app), [ULAK landing](https://github.com/cdliai/ulak-landing) | Private product development |
-| Agent tooling | [CDLI Agent Skills](https://github.com/cdliai/cdli-agent-skills) | Public interface layer |
-| Language and text intelligence | [Durak](https://github.com/cdliai/durak), [Ottoman NER](https://github.com/cdliai/ottoman-ner), [Ottominer](https://github.com/cdliai/ottominer) | Public research and tooling |
-| Knowledge systems | [OpenCR](https://github.com/cdliai/opencr), [Holy Graph](https://github.com/cdliai/holy-graph) | Public infrastructure experiments |
-| Internal platforms | Orqel Intelligence, D3NS, Daedalus, BetterQuery | Private systems |
+| ULAK-1 Classifier | Labels Turkish legislation by sector and policy area | [Benchmark](https://cdli.ai/benchmarks/ulak-classifier) · [Article](https://cdli.ai/yayinlar/ulak-classifier) |
+| TR-Öngörü Bench | Forecasting questions about Türkiye, scored against outcomes | [Benchmark](https://cdli.ai/benchmarks/tr-ongoru) |
+| Türkiye Olasılık Endeksi | Pre-registered forecasts, scored after the event | [Index](https://cdli.ai/endeks) · [Ledger](https://github.com/cdliai/ulak-ledger) |
+| Durak | Modular Turkish NLP preprocessing toolkit in Python and Rust | [Repository](https://github.com/cdliai/durak) |
+| Ottoman NER, Ottominer | Ottoman Turkish named entity recognition and text mining | [NER](https://github.com/cdliai/ottoman-ner) · [Ottominer](https://github.com/cdliai/ottominer) |
 
-## Operating Principles
+All research: [cdli.ai/arastirma](https://cdli.ai/arastirma) · Models and datasets: [huggingface.co/CDLIai](https://huggingface.co/CDLIai)
 
-- Review-first engineering: protected default branches, CODEOWNER review gates, and explicit ownership.
-- Useful public work: public repositories should be installable, inspectable, and connected to a clear problem.
-- Private where necessary: production systems, customer data, secrets, and commercial product logic stay behind tighter access boundaries.
-- Human agency stays central: AI systems should amplify judgment, not hide responsibility.
+## Products
 
-## Security And Governance
+| Product | What it does | Link |
+| --- | --- | --- |
+| ULAK | Forecasting and decision intelligence for Türkiye | [cdli.ai/ulak](https://cdli.ai/ulak) |
+| ROTA | Voice-first AI learning platform | [cdli.ai/rota](https://cdli.ai/rota) |
+| Mercek | Search and AI visibility platform | [cdli.ai/urunler/mercek](https://cdli.ai/urunler/mercek) |
+| KASA | Desktop finance app for small businesses | [cdli.ai/urunler/kasa](https://cdli.ai/urunler/kasa) |
 
-CDLI repositories use protected default branches and owner review gates. Security reports should be sent privately instead of opened as public issues.
+## Open tooling
 
-- [Security policy](https://github.com/cdliai/.github/blob/main/SECURITY.md)
-- [Contribution guide](https://github.com/cdliai/.github/blob/main/CONTRIBUTING.md)
-- [Support](https://github.com/cdliai/.github/blob/main/SUPPORT.md)
+- [CDLI Agent Skills](https://github.com/cdliai/cdli-agent-skills): agent-facing skills for code review, security audits and architecture mapping. Also at [cdli.ai/skills](https://cdli.ai/skills).
+- [OpenCR](https://github.com/cdliai/opencr) and [Holy Graph](https://github.com/cdliai/holy-graph): knowledge system experiments.
 
-## Work With Us
+## How we work
 
-We are interested in collaborations around:
+- Methods and limits are published with every model, dataset and benchmark.
+- Forecasts are registered before the outcome and scored after it.
+- Production systems, customer data and secrets stay private.
+- Protected default branches and owner review on every repository.
 
-- agentic workflow design
-- retrieval and evaluation systems
-- Ottoman and Turkish language technologies
-- applied decision intelligence
-- production-grade AI infrastructure
+Security reports go privately to the address in the [security policy](https://github.com/cdliai/.github/blob/main/SECURITY.md), never to public issues. See also the [contribution guide](https://github.com/cdliai/.github/blob/main/CONTRIBUTING.md) and [support](https://github.com/cdliai/.github/blob/main/SUPPORT.md).
 
-Reach us at [info@cdli.ai](mailto:info@cdli.ai).
+## Contact
+
+[info@cdli.ai](mailto:info@cdli.ai) · [cdli.ai/iletisim](https://cdli.ai/iletisim) · [X](https://x.com/cdli_ai) · [LinkedIn](https://www.linkedin.com/company/cdli-ai/)
